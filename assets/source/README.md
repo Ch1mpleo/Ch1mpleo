@@ -11,3 +11,5 @@ Rebuild the SVG assets from the repository root:
 ```sh
 uv run --with fonttools python scripts/build-profile-assets.py
 ```
+
+The build also updates the README's desktop and mobile banner URLs with content hashes, so GitHub requests a fresh image whenever the artwork changes.

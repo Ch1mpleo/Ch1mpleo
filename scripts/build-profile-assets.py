@@ -1,8 +1,10 @@
 """Build profile SVGs: uv run --with fonttools python scripts/build-profile-assets.py."""
 
 import base64
+import hashlib
 from html import escape
 from pathlib import Path
+import re
 import xml.etree.ElementTree as ET
 
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -130,5 +132,14 @@ for name, value in {
 <rect width="300" height="34" fill="{BLACK}"/><rect width="5" height="34" fill="{GREEN}"/>{label('KEEP MOVING FORWARD',19,23,17,GREEN)}<path d="M277 8v18m-9-9h18" stroke="{GREEN}"/></svg>''',
     "section-divider.svg": f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="Section divider"><path d="M0 12H1200" stroke="#343c2c"/><path d="M0 12H110" stroke="{GREEN}" stroke-width="3"/>{symbol(1170,2,21,GREEN)}</svg>''',
 }.items():
-    (ASSETS / name).write_text(value + "\n", encoding="utf-8")
+    (ASSETS / name).write_text(value + "\n", encoding="utf-8", newline="\n")
     print(f"Built assets/{name}")
+
+# GitHub caches raw image URLs. Change the URL only when the banner bytes change.
+readme_path = ROOT / "README.md"
+readme = readme_path.read_text(encoding="utf-8")
+for name in ("profile-header.svg", "profile-header-mobile.svg"):
+    version = hashlib.sha256((ASSETS / name).read_bytes()).hexdigest()[:12]
+    pattern = r"\./assets/" + re.escape(name) + r"(?:\?v=[\da-f]+)?"
+    readme = re.sub(pattern, f"./assets/{name}?v={version}", readme)
+readme_path.write_text(readme, encoding="utf-8", newline="\n")

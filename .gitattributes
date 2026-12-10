@@ -1,0 +1,3 @@
+# Keep generated profile assets consistent across Windows and CI.
+README.md text eol=lf
+assets/*.svg text eol=lf

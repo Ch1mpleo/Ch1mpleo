@@ -1,7 +1,7 @@
 <a href="https://ch1mple.id.vn/">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile.svg" />
-    <img src="./assets/profile-header.svg" width="100%" alt="Ch1mpleo — Do Huu Viet Anh. Software developer and visual builder in Vietnam. Build, experiment, repeat." />
+    <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile.svg?v=6abba8bce798" />
+    <img src="./assets/profile-header.svg?v=3936ba0864d4" width="100%" alt="Ch1mpleo — Do Huu Viet Anh. Software developer and visual builder in Vietnam. Build, experiment, repeat." />
   </picture>
 </a>
 
