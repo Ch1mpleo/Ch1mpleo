@@ -72,9 +72,7 @@ def banner(mobile=False):
 <rect y="{baseline-85}" width="{w}" height="{h-baseline+85}" fill="url(#bottom)"/>
 <rect x="{w-120}" y="26" width="92" height="115" fill="url(#dots)" opacity=".7"/>
 <rect x="32" y="32" width="168" height="148" rx="2" fill="{GREEN}"/>
-{label('VA / PERSONAL FILE',44,53,11,BLACK)}
-<path d="M44 62H188" stroke="{BLACK}"/>
-{symbol(48,76,82)}
+{symbol(48,54,94)}
 {label('VN',150,108,23,BLACK)}
 <g fill="{BLACK}">{barcode(44,166,2,6)}</g>
 {label('DO HUU',224,54,19)}
@@ -83,9 +81,9 @@ def banner(mobile=False):
 {label('SOFTWARE + VISUALS',224,132,12,'#a3ab99')}
 {title('CH1MPLEO',29,baseline,138 if mobile else 132,width=name_width)}
 {label('SOFTWARE DEVELOPER',34,baseline+38,24)}
-{label('WEB / MOBILE / CREATIVE CODE',34,baseline+69,17,'#a3ab99')}
+{label('WEB, MOBILE & CREATIVE CODE',34,baseline+69,17,'#a3ab99')}
 <path d="M34 {h-66}H{370 if mobile else 690}" stroke="{GREEN}" stroke-width="2"/>
-{label('BUILD / EXPERIMENT / REPEAT',34,h-36,15,GREEN)}
+{label('BUILD. EXPERIMENT. REPEAT.',34,h-36,15,GREEN)}
 {label('DESTROYER / MARATHON',w-23,176,11,GREEN,extra=f'transform="rotate(90 {w-23} 176)"')}
 <path d="M{w-60} {h-73}v26m-13-13h26" stroke="{GREEN}" stroke-width="2"/>
 <rect x=".5" y=".5" width="{w-1}" height="{h-1}" fill="none" stroke="#30372a"/>
