@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="60" viewBox="0 0 720 60" role="img" aria-label="02. TOOLKIT">
+<style>@media(max-width:500px){.detail{display:none}}</style>
+<rect width="720" height="60" fill="#0a0c0a"/>
+<rect x="0" y="11" width="38" height="38" fill="#c4ff00"/>
+<text x="7" y="38" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-weight="600" font-size="21" fill="#0a0c0a" >02</text>
+<g aria-label="TOOLKIT" fill="#eeefe8" transform="translate(52 41) scale(0.013672 -0.013672)"><path transform="translate(0 0)" d="M229 0V1422H20V1760H790V1422H581V0Z"/><path transform="translate(810 0)" d="M498 -16Q287 -16 175.5 111.5Q64 239 64 480V1316Q64 1542 174.5 1659.0Q285 1776 498 1776Q711 1776 821.5 1659.0Q932 1542 932 1316V480Q932 239 820.5 111.5Q709 -16 498 -16ZM501 308Q581 308 581 463V1322Q581 1452 503 1452Q415 1452 415 1319V461Q415 379 435.0 343.5Q455 308 501 308Z"/><path transform="translate(1806 0)" d="M498 -16Q287 -16 175.5 111.5Q64 239 64 480V1316Q64 1542 174.5 1659.0Q285 1776 498 1776Q711 1776 821.5 1659.0Q932 1542 932 1316V480Q932 239 820.5 111.5Q709 -16 498 -16ZM501 308Q581 308 581 463V1322Q581 1452 503 1452Q415 1452 415 1319V461Q415 379 435.0 343.5Q455 308 501 308Z"/><path transform="translate(2802 0)" d="M78 0V1760H430V300H792V0Z"/><path transform="translate(3616 0)" d="M78 0V1760H426V1055L590 1760H944L747 954L985 0H620L428 852V0Z"/><path transform="translate(4583 0)" d="M62 0V1760H402V0Z"/><path transform="translate(5047 0)" d="M229 0V1422H20V1760H790V1422H581V0Z"/></g>
+<g class="detail"><path d="M360 30H550" stroke="#343c2c"/>
+<text x="706" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-weight="600" font-size="10" fill="#a3ab99" text-anchor="end">WORKING MATERIALS</text></g>
+</svg>

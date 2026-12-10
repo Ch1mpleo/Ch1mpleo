@@ -1,53 +1,37 @@
-<div align="center">
+<a href="https://ch1mple.id.vn/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile.svg" />
+    <img src="./assets/profile-header.svg" width="100%" alt="Ch1mpleo — Do Huu Viet Anh. Software developer and visual builder in Vietnam. Build, experiment, repeat." />
+  </picture>
+</a>
 
-  <a href="https://github.com/Ch1mpleo">
-    <img src="./assets/profile-header.svg" width="100%" alt="Ch1mpleo — Do Huu Viet Anh" />
-  </a>
+<p align="center">
+  <a href="https://ch1mple.id.vn/"><img src="./assets/link-portfolio.svg" width="82" alt="View my portfolio" /></a><a href="https://github.com/Ch1mpleo?tab=repositories"><img src="./assets/link-projects.svg" width="74" alt="Explore my projects" /></a><a href="mailto:vietanh051203@gmail.com"><img src="./assets/link-email.svg" width="54" alt="Email Viet Anh" /></a>
+</p>
 
-  <br/>
-
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1800&color=FFFFFF&center=true&vCenter=true&width=760&height=32&lines=Somewhere+in+the+heavens...+they+are+waiting.;Escape+will+make+me+God."
-    alt="Quotes from Marathon"
-  />
-
-  <br/>
-
-  <a href="mailto:vietanh051203@gmail.com"><img src="https://img.shields.io/badge/EMAIL-vietanh051203%40gmail.com-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email Viet Anh" /></a>
+<p align="center">
   <a href="https://github.com/Ch1mpleo"><img src="https://komarev.com/ghpvc/?username=Ch1mpleo&style=flat-square&color=FFFFFF&labelColor=000000&label=PROFILE+VIEWS" alt="Profile views" /></a>
+</p>
 
-</div>
+<h2><img src="./assets/section-profile.svg" width="100%" alt="01 / Who I am" /></h2>
 
-<img src="./assets/section-divider.svg" width="100%" alt="" />
+<img align="left" src="https://media.tenor.com/uzT7Uv5oTycAAAAC/deku-mha.gif" width="24%" alt="Deku from My Hero Academia, standing determined to keep going" />
 
-<table>
-  <tr>
-    <td width="31%" valign="middle" align="center">
-      <img src="https://media.tenor.com/uzT7Uv5oTycAAAAC/deku-mha.gif" alt="Deku from My Hero Academia" width="250" />
-      <br/>
-      <sub><em>“You too can become a hero.”</em></sub>
-    </td>
-    <td width="69%" valign="middle">
-      <h2>WHO AM I?</h2>
-      <p>
-        Hey, I'm <strong>Viet Anh</strong> (<code>Ch1mpleo</code>) — a software developer and student at <strong>FPT University</strong> in Vietnam.
-      </p>
-      <p>
-        I build products across <strong>C# / .NET</strong>, <strong>TypeScript / React</strong>, and mobile. I enjoy owning the whole path: shaping the domain, designing APIs and data flows, connecting external services, and turning it all into an interface that feels clear and intentional.
-      </p>
-      <p>
-        My capstone, <strong>OboxSTEAM</strong>, is where I have invested the most care and effort. Building its API, web platform, and parent mobile app taught me how much thought it takes to make many roles, workflows, and technologies feel like one coherent product.
-      </p>
-      <p>
-        Deku stays here because his journey reminds me that becoming capable is not about starting gifted — it is about choosing to improve, helping people, and getting back up every time.
-      </p>
-    </td>
-  </tr>
-</table>
+<img src="./assets/deku-label.svg" width="210" alt="Keep moving forward" />
 
-<img src="./assets/section-divider.svg" width="100%" alt="" />
+Hey, I'm **Viet Anh** (`Ch1mpleo`), a software developer in Vietnam.
 
-## LOADED MODULES
+I build across **C# / .NET**, **TypeScript / React**, and mobile. My projects range from APIs and product interfaces to developer tools and experiments with motion, graphics, and games.
+
+I enjoy figuring out how the pieces fit together, then making something useful and clear enough for someone else to use.
+
+Deku's journey stays with me: keep learning, help people, and get back up for another attempt.
+
+*“You too can become a hero.”*
+
+<br clear="all" />
+
+<h2><img src="./assets/section-toolkit.svg" width="100%" alt="02 / Toolkit" /></h2>
 
 <table width="100%">
   <tr>
@@ -101,37 +85,29 @@
   </tr>
 </table>
 
-<img src="./assets/section-divider.svg" width="100%" alt="" />
+<h2><img src="./assets/section-after-hours.svg" width="100%" alt="03 / After hours" /></h2>
 
-## AFTER HOURS
+I like games with weight, mystery, and worlds that leave room to explore. **Soulsborne** for the challenge and lore, **ARC Raiders** for its lived-in sci-fi, and **Marathon** for its color, typography, and atmosphere.
 
 <a href="https://steamcommunity.com/id/Ch1mpleo/">
-  <img align="right" src="./assets/steam-card.svg?v=2f04bf33ed7d" width="42%" alt="Viet Anh's Steam activity with Marathon artwork and recently played games" />
+  <img src="./assets/steam-card.svg?v=bd6206a6039c" width="420" alt="Viet Anh's Steam activity with Marathon artwork and recently played games" />
 </a>
 
-<p><code>GAMES //</code></p>
-<p>
-  I like games with weight, mystery, and worlds that do not explain everything. <strong>Soulsborne</strong> for the challenge and lore, <strong>ARC Raiders</strong> for its tense lived-in sci-fi, and <strong>Marathon</strong> for its fearless color, typography, and atmosphere.
-</p>
+<h2><img src="./assets/section-contributions.svg" width="100%" alt="04 / Contribution log" /></h2>
 
-<br clear="all" />
+<p align="center">
+  <img src="./profile-3d-contrib/profile-compact.svg" width="85%" alt="Viet Anh's GitHub contributions rendered as a 3D calendar" />
+</p>
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
-## CONTRIBUTION LOG
-
-<p align="center"><sub>A year of building, rendered in 3D.</sub></p>
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-compact.svg" width="68%" alt="Viet Anh's GitHub contributions rendered as a compact 3D calendar" />
+<p>
+  <strong>Still learning. Still building.</strong><br/>
 </p>
 
-<br/>
+<p>
+  <a href="mailto:vietanh051203@gmail.com"><img src="./assets/link-email.svg" width="54" alt="Email Viet Anh" /></a>
+  <a href="https://github.com/Ch1mpleo?tab=repositories"><img src="./assets/link-projects.svg" width="74" alt="Explore my projects" /></a>
+</p>
 
-<div align="center">
-  <sub>Built by <strong>Viet Anh</strong> — fueled by curiosity, late nights, and one more attempt.</sub>
-  <br/><br/>
-  <a href="mailto:vietanh051203@gmail.com">Say hello</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://github.com/Ch1mpleo?tab=repositories">Explore my work</a>
-</div>
+<sub>Marathon / Destroyer artwork © Bungie · Deku / My Hero Academia © their respective creators.</sub>

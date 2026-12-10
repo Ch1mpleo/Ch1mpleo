@@ -82,25 +82,27 @@ function render({ name, playtime, games }, { avatar, art, capsules }) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" role="img" aria-label="${escapeXml(`${name}'s Steam card: ${playtime}; ${games.map((game) => `${game.name}, ${game.recentHours} hours in the past two weeks`).join('; ')}`)}">
   <defs>
-    <clipPath id="card"><rect width="420" height="250" rx="10"/></clipPath>
-    <clipPath id="avatar"><rect x="15" y="13" width="50" height="50" rx="6"/></clipPath>
-    <linearGradient id="shade" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#080c14" stop-opacity=".95"/><stop offset=".72" stop-color="#080c14" stop-opacity=".77"/><stop offset="1" stop-color="#080c14" stop-opacity=".45"/></linearGradient>
+    <clipPath id="card"><rect width="420" height="250" rx="2"/></clipPath>
+    <clipPath id="avatar"><rect x="15" y="13" width="50" height="50" rx="2"/></clipPath>
+    <linearGradient id="shade" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#0a0c0a" stop-opacity=".95"/><stop offset=".72" stop-color="#0a0c0a" stop-opacity=".82"/><stop offset="1" stop-color="#0a0c0a" stop-opacity=".55"/></linearGradient>
   </defs>
   <style>
     text { font-family: Arial, Helvetica, sans-serif; fill: #fff; }
-    .name { font-size: 19px; font-weight: 700; }
+    .name { font-size: 19px; font-weight: 700; fill: #c4ff00; }
     .game { font-size: 14px; font-weight: 700; }
-    .label { font-size: 11px; fill: #cad5de; }
-    .time { font-size: 12px; fill: #e7f6f1; }
+    .label { font-size: 11px; fill: #c4ccbc; }
+    .time { font-size: 12px; fill: #eeefe8; }
   </style>
   <g clip-path="url(#card)">
-    <rect width="420" height="250" fill="#151e26"/>
+    <rect width="420" height="250" fill="#0a0c0a"/>
     <image href="${art}" width="420" height="250" preserveAspectRatio="xMidYMid slice"/>
     <rect width="420" height="250" fill="url(#shade)"/>
+    <rect x="15" width="85" height="3" fill="#c4ff00"/>
+    <rect x="394" y="18" width="10" height="10" fill="#c4ff00"/>
     <image href="${avatar}" x="15" y="13" width="50" height="50" clip-path="url(#avatar)"/>
     <text x="77" y="34" class="name">${escapeXml(name)}</text>
     <text x="77" y="52" class="time">${escapeXml(playtime)}</text>
-    <path d="M15 73H405" stroke="#b5f5dd" stroke-opacity=".45"/>
+    <path d="M15 73H405" stroke="#c4ff00" stroke-opacity=".6"/>
 ${rows}
   </g>
 </svg>\n`;

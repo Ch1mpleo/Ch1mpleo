@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="20" viewBox="0 0 82 20" role="img" aria-label="Portfolio">
+<rect width="82" height="20" fill="#0a0c0a"/>
+<rect x="1" y="9" width="2" height="2" fill="#c4ff00"/>
+<text x="8" y="14" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-weight="600" font-size="10" fill="#eeefe8" >PORTFOLIO</text>
+<path d="M8 19H79" stroke="#343c2c"/>
+<g fill="none" stroke="#c4ff00" stroke-width="1"><path d="M70 14l7-7m-6 0h6v6"/></g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="60" viewBox="0 0 720 60" role="img" aria-label="01. WHO I AM">
+<style>@media(max-width:500px){.detail{display:none}}</style>
+<rect width="720" height="60" fill="#0a0c0a"/>
+<rect x="0" y="11" width="38" height="38" fill="#c4ff00"/>
+<text x="7" y="38" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-weight="600" font-size="21" fill="#0a0c0a" >01</text>
+<g aria-label="WHO I AM" fill="#eeefe8" transform="translate(52 41) scale(0.013672 -0.013672)"><path transform="translate(0 0)" d="M216 0 27 1760H371L468 649L567 1760H895L989 649L1083 1760H1431L1239 0H817L729 847L645 0Z"/><path transform="translate(1458 0)" d="M78 0V1760H428V1131H594V1760H944V0H594V798H428V0Z"/><path transform="translate(2480 0)" d="M498 -16Q287 -16 175.5 111.5Q64 239 64 480V1316Q64 1542 174.5 1659.0Q285 1776 498 1776Q711 1776 821.5 1659.0Q932 1542 932 1316V480Q932 239 820.5 111.5Q709 -16 498 -16ZM501 308Q581 308 581 463V1322Q581 1452 503 1452Q415 1452 415 1319V461Q415 379 435.0 343.5Q455 308 501 308Z"/><path transform="translate(3476 0)" d=""/><path transform="translate(3956 0)" d="M62 0V1760H402V0Z"/><path transform="translate(4420 0)" d=""/><path transform="translate(4900 0)" d="M30 0 200 1760H797L964 0H631L606 284H394L372 0ZM419 565H579L502 1460H486Z"/><path transform="translate(5894 0)" d="M78 0V1760H614L762 687L909 1760H1450V0H1128V1268L926 0H610L396 1268V0Z"/></g>
+<g class="detail"><path d="M360 30H550" stroke="#343c2c"/>
+<text x="706" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-weight="600" font-size="10" fill="#a3ab99" text-anchor="end">PERSONAL FILE</text></g>
+</svg>
