@@ -90,7 +90,7 @@
 I like games with weight, mystery, and worlds that leave room to explore. **Soulsborne** for the challenge and lore, **ARC Raiders** for its lived-in sci-fi, and **Marathon** for its color, typography, and atmosphere.
 
 <a href="https://steamcommunity.com/id/Ch1mpleo/">
-  <img src="./assets/steam-card.svg?v=bd6206a6039c" width="420" alt="Viet Anh's Steam activity with Marathon artwork and recently played games" />
+  <img src="./assets/steam-card.svg?v=040cd9075076" width="420" alt="Viet Anh's Steam activity with Marathon artwork and recently played games" />
 </a>
 
 <h2><img src="./assets/section-contributions.svg" width="100%" alt="04 / Contribution log" /></h2>
