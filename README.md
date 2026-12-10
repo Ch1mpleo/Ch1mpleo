@@ -15,21 +15,21 @@
 
 <h2><img src="./assets/section-profile.svg" width="100%" alt="01 / Who I am" /></h2>
 
-<img align="left" src="https://media.tenor.com/uzT7Uv5oTycAAAAC/deku-mha.gif" width="24%" alt="Deku from My Hero Academia, standing determined to keep going" />
-
-<img src="./assets/deku-label.svg" width="210" alt="Keep moving forward" />
-
-Hey, I'm **Viet Anh** (`Ch1mpleo`), a software developer in Vietnam.
-
-I build across **C# / .NET**, **TypeScript / React**, and mobile. My projects range from APIs and product interfaces to developer tools and experiments with motion, graphics, and games.
-
-I enjoy figuring out how the pieces fit together, then making something useful and clear enough for someone else to use.
-
-Deku's journey stays with me: keep learning, help people, and get back up for another attempt.
-
-*“You too can become a hero.”*
-
-<br clear="all" />
+<table width="100%">
+  <tr>
+    <td width="28%" valign="top" align="center">
+      <img src="https://media.tenor.com/uzT7Uv5oTycAAAAC/deku-mha.gif" width="100%" alt="Deku from My Hero Academia, standing determined to keep going" />
+    </td>
+    <td width="72%" valign="top">
+      <img src="./assets/deku-label.svg" width="210" alt="Keep moving forward" />
+      <p>Hey, I'm <strong>Viet Anh</strong> (<code>Ch1mpleo</code>), a software developer in Vietnam.</p>
+      <p>I build across <strong>C# / .NET</strong>, <strong>TypeScript / React</strong>, and mobile. My projects range from APIs and product interfaces to developer tools and experiments with motion, graphics, and games.</p>
+      <p>I enjoy figuring out how the pieces fit together, then making something useful and clear enough for someone else to use.</p>
+      <p>Deku's journey stays with me: keep learning, help people, and get back up for another attempt.</p>
+      <p><em>“You too can become a hero.”</em></p>
+    </td>
+  </tr>
+</table>
 
 <h2><img src="./assets/section-toolkit.svg" width="100%" alt="02 / Toolkit" /></h2>
 
